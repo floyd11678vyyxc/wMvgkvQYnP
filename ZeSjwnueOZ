@@ -1,0 +1,17 @@
+```
+import random
+
+def generate_random_list(n):
+    return [random.randint(1, 100) for _ in range(n)]
+
+n = random.randint(10, 20)
+random_list = generate_random_list(n)
+
+print(random_list)
+
+total = sum(random_list)
+average = total / n
+
+print("Total:", total)
+print("Average:", average)
+```
